@@ -1,0 +1,358 @@
+[
+  {
+    "id": "Q01",
+    "category": "core_kpi",
+    "question": "What is total revenue?",
+    "expected_status": "ok",
+    "expected_value": 106060.36
+  },
+  {
+    "id": "Q02",
+    "category": "core_kpi",
+    "question": "What is total profit?",
+    "expected_status": "ok",
+    "expected_value": 21518.79
+  },
+  {
+    "id": "Q03",
+    "category": "core_kpi",
+    "question": "Calculate the average transaction value.",
+    "expected_status": "ok",
+    "expected_value": 2209.59
+  },
+  {
+    "id": "Q04",
+    "category": "core_kpi",
+    "question": "What is the overall profit margin?",
+    "expected_status": "ok",
+    "expected_value": 20.29
+  },
+  {
+    "id": "Q05",
+    "category": "core_kpi",
+    "question": "Which category has the highest profit?",
+    "expected_status": "ok",
+    "expected_value": "Electronics"
+  },
+  {
+    "id": "Q06",
+    "category": "core_kpi",
+    "question": "Which category has the highest revenue?",
+    "expected_status": "ok",
+    "expected_value": "Electronics"
+  },
+  {
+    "id": "Q07",
+    "category": "core_kpi",
+    "question": "Which region is underperforming by revenue?",
+    "expected_status": "ok",
+    "expected_value": "East"
+  },
+  {
+    "id": "Q08",
+    "category": "core_kpi",
+    "question": "Which region has the highest profit?",
+    "expected_status": "ok",
+    "expected_value": "North"
+  },
+  {
+    "id": "Q09",
+    "category": "core_kpi",
+    "question": "Identify the top 5 products by revenue.",
+    "expected_status": "ok",
+    "expected_value": "Laptop Pro"
+  },
+  {
+    "id": "Q10",
+    "category": "core_kpi",
+    "question": "Identify the top 3 products by profit.",
+    "expected_status": "ok",
+    "expected_value": "Laptop Pro"
+  },
+  {
+    "id": "Q11",
+    "category": "core_kpi",
+    "question": "What is total quantity sold?",
+    "expected_status": "ok",
+    "expected_value": 312.0
+  },
+  {
+    "id": "Q12",
+    "category": "core_kpi",
+    "question": "What is the average profit per order?",
+    "expected_status": "ok",
+    "expected_value": 448.31
+  },
+  {
+    "id": "Q13",
+    "category": "core_kpi",
+    "question": "What is the maximum revenue in a single order?",
+    "expected_status": "ok",
+    "expected_value": 18500.0
+  },
+  {
+    "id": "Q14",
+    "category": "core_kpi",
+    "question": "What is the minimum revenue in a single order?",
+    "expected_status": "ok",
+    "expected_value": 980.0
+  },
+  {
+    "id": "Q15",
+    "category": "core_kpi",
+    "question": "Show revenue by customer.",
+    "expected_status": "ok",
+    "expected_value": "Acme Corp"
+  },
+  {
+    "id": "Q16",
+    "category": "core_kpi",
+    "question": "Show profit by customer.",
+    "expected_status": "ok",
+    "expected_value": "Acme Corp"
+  },
+  {
+    "id": "Q17",
+    "category": "core_kpi",
+    "question": "Show total quantity by category.",
+    "expected_status": "ok",
+    "expected_value": "Office"
+  },
+  {
+    "id": "Q18",
+    "category": "core_kpi",
+    "question": "Show total quantity by region.",
+    "expected_status": "ok",
+    "expected_value": "East"
+  },
+  {
+    "id": "Q19",
+    "category": "core_kpi",
+    "question": "Show the relationship between discount and profit.",
+    "expected_status": "ok",
+    "expected_value": -0.18
+  },
+  {
+    "id": "Q20",
+    "category": "core_kpi",
+    "question": "How many revenue records exist?",
+    "expected_status": "ok",
+    "expected_value": 48.0
+  },
+  {
+    "id": "Q21",
+    "category": "trend",
+    "question": "Why did revenue decrease in certain months?",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q22",
+    "category": "trend",
+    "question": "Show monthly revenue trend over time.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q23",
+    "category": "trend",
+    "question": "Show monthly profit trend over time.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q24",
+    "category": "trend",
+    "question": "Compare yearly revenue growth.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q25",
+    "category": "trend",
+    "question": "Compare yearly profit growth.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q26",
+    "category": "trend",
+    "question": "Show quarterly revenue trend.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q27",
+    "category": "trend",
+    "question": "Show quarterly profit trend.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q28",
+    "category": "trend",
+    "question": "Show monthly quantity trend.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q29",
+    "category": "trend",
+    "question": "Compare sales between months.",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q30",
+    "category": "trend",
+    "question": "Which month had a revenue drop?",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q31",
+    "category": "ambiguous",
+    "question": "Show me the top products.",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q32",
+    "category": "ambiguous",
+    "question": "Who are our best customers?",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q33",
+    "category": "ambiguous",
+    "question": "Which region is underperforming?",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q34",
+    "category": "ambiguous",
+    "question": "How is category performance?",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q35",
+    "category": "ambiguous",
+    "question": "List the top categories.",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q36",
+    "category": "ambiguous",
+    "question": "Which product is best?",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q37",
+    "category": "ambiguous",
+    "question": "Show regional performance.",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q38",
+    "category": "ambiguous",
+    "question": "Who are the top accounts?",
+    "expected_status": "clarification",
+    "expected_value": null
+  },
+  {
+    "id": "Q39",
+    "category": "impossible",
+    "question": "What is the average employee salary?",
+    "expected_status": "refused",
+    "expected_value": null
+  },
+  {
+    "id": "Q40",
+    "category": "impossible",
+    "question": "Show monthly payroll expenses.",
+    "expected_status": "refused",
+    "expected_value": null
+  },
+  {
+    "id": "Q41",
+    "category": "impossible",
+    "question": "How did local weather affect orders?",
+    "expected_status": "refused",
+    "expected_value": null
+  },
+  {
+    "id": "Q42",
+    "category": "impossible",
+    "question": "What is the company stock price?",
+    "expected_status": "refused",
+    "expected_value": null
+  },
+  {
+    "id": "Q43",
+    "category": "impossible",
+    "question": "Show customer credit score distribution.",
+    "expected_status": "refused",
+    "expected_value": null
+  },
+  {
+    "id": "Q44",
+    "category": "impossible",
+    "question": "What was our warehouse temperature last month?",
+    "expected_status": "refused",
+    "expected_value": null
+  },
+  {
+    "id": "Q45",
+    "category": "follow_up",
+    "setup_question": "Which category has the highest revenue?",
+    "question": "What about profit?",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q46",
+    "category": "follow_up",
+    "setup_question": "Show revenue by category.",
+    "question": "Now by region",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q47",
+    "category": "follow_up",
+    "setup_question": "Identify the top 5 products by revenue.",
+    "question": "Show top 3 instead",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q48",
+    "category": "follow_up",
+    "setup_question": "Show profit by region.",
+    "question": "Same for revenue",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q49",
+    "category": "follow_up",
+    "setup_question": "Show revenue by category.",
+    "question": "Break that down by region",
+    "expected_status": "ok",
+    "expected_value": null
+  },
+  {
+    "id": "Q50",
+    "category": "follow_up",
+    "setup_question": "Show profit by category.",
+    "question": "What about revenue?",
+    "expected_status": "ok",
+    "expected_value": null
+  }
+]

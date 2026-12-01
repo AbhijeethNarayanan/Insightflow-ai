@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 50
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8"
+textColor = "#0F172A"

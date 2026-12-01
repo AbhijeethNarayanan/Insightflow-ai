@@ -1,0 +1,33 @@
+metrics:
+  revenue:
+    display_name: Total Revenue
+    description: Sum of sales or revenue across selected records.
+    formula_type: sum
+    role_aliases: [revenue, sales, total_sales, amount, net_sales, gross_sales, mrr]
+    format: currency
+  profit:
+    display_name: Total Profit
+    description: Sum of profit or net income across selected records.
+    formula_type: sum
+    role_aliases: [profit, net_profit, gross_profit, margin_amount, earnings]
+    format: currency
+  profit_margin_pct:
+    display_name: Profit Margin (%)
+    description: Weighted ratio of Total Profit divided by Total Revenue (SUM(profit) / SUM(revenue) * 100).
+    formula_type: ratio_pct
+    numerator_role: profit
+    denominator_role: revenue
+    format: percent
+  average_order_value:
+    display_name: Average Order Value (AOV)
+    description: Total Revenue divided by unique orders (or transaction count when no order ID exists).
+    formula_type: aov
+    numerator_role: revenue
+    order_id_aliases: [order_id, transaction_id, invoice_id, id]
+    format: currency
+  period_growth_pct:
+    display_name: Period-over-Period Growth (%)
+    description: Percentage change in Total Revenue between consecutive time periods.
+    formula_type: growth_pct
+    numerator_role: revenue
+    format: percent

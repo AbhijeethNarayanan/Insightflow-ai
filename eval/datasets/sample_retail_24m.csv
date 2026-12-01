@@ -1,0 +1,49 @@
+order_id,order_date,region,category,product,customer,quantity,discount,revenue,profit
+ORD-2001,2025-01-10,West,Electronics,Laptop Pro,Acme Corp,4,0.0,1000.0,300.0
+ORD-2002,2025-01-20,East,Furniture,Standing Desk,Globex,5,0.05,980.0,249.9
+ORD-2003,2025-02-10,East,Furniture,Ergo Chair,Initech,5,0.05,1143.05,291.48
+ORD-2004,2025-02-20,North,Office,Desk Lamp,Umbrella,6,0.1,1119.72,235.14
+ORD-2005,2025-03-10,North,Office,Paper Pack,Soylent,6,0.1,1269.11,266.51
+ORD-2006,2025-03-20,South,Electronics,Monitor 4K,Wayne Co,7,0.15,1242.67,205.04
+ORD-2007,2025-04-10,South,Electronics,Laptop Pro,Acme Corp,7,0.15,1356.65,223.85
+ORD-2008,2025-04-20,West,Furniture,Standing Desk,Globex,8,0.2,1327.79,159.33
+ORD-2009,2025-05-10,West,Furniture,Ergo Chair,Initech,8,0.2,1392.95,167.15
+ORD-2010,2025-05-20,East,Office,Desk Lamp,Umbrella,9,0.0,1514.07,454.22
+ORD-2011,2025-06-10,East,Office,Paper Pack,Soylent,9,0.0,1531.88,459.56
+ORD-2012,2025-06-20,North,Electronics,Monitor 4K,Wayne Co,4,0.05,1501.24,382.82
+ORD-2013,2025-07-10,North,Electronics,Laptop Pro,Acme Corp,4,0.05,1479.8,377.35
+ORD-2014,2025-07-20,South,Furniture,Standing Desk,Globex,5,0.1,1449.6,304.42
+ORD-2015,2025-08-10,South,Furniture,Ergo Chair,Initech,5,0.1,1416.36,297.44
+ORD-2016,2025-08-20,West,Office,Desk Lamp,Umbrella,6,0.15,1386.85,228.83
+ORD-2017,2025-09-10,West,Office,Paper Pack,Soylent,6,0.15,1374.06,226.72
+ORD-2018,2025-09-20,East,Electronics,Monitor 4K,Wayne Co,7,0.2,1344.82,161.38
+ORD-2019,2025-10-10,East,Electronics,Laptop Pro,Acme Corp,7,0.2,1380.23,165.63
+ORD-2020,2025-10-20,North,Furniture,Standing Desk,Globex,8,0.0,1500.25,450.07
+ORD-2021,2025-11-10,North,Furniture,Ergo Chair,Initech,8,0.0,1609.68,482.9
+ORD-2022,2025-11-20,South,Office,Desk Lamp,Umbrella,9,0.05,1577.48,402.26
+ORD-2023,2025-12-10,South,Office,Paper Pack,Soylent,9,0.05,1754.08,447.29
+ORD-2024,2025-12-20,West,Electronics,Monitor 4K,Wayne Co,4,0.1,1718.28,360.84
+ORD-2025,2026-01-10,West,Electronics,Laptop Pro,Acme Corp,4,0.1,1939.2,407.23
+ORD-2026,2026-01-20,East,Furniture,Standing Desk,Globex,5,0.15,1898.8,313.3
+ORD-2027,2026-02-10,East,Furniture,Ergo Chair,Initech,5,0.15,2127.1,350.97
+ORD-2028,2026-02-20,North,Office,Desk Lamp,Umbrella,6,0.2,2081.84,249.82
+ORD-2029,2026-03-10,North,Office,Paper Pack,Soylent,6,0.2,2276.53,273.18
+ORD-2030,2026-03-20,South,Electronics,Monitor 4K,Wayne Co,7,0.0,2474.49,742.35
+ORD-2031,2026-04-10,South,Electronics,Laptop Pro,Acme Corp,7,0.0,2616.25,784.88
+ORD-2032,2026-04-20,West,Furniture,Standing Desk,Globex,8,0.05,2563.92,653.8
+ORD-2033,2026-05-10,West,Furniture,Ergo Chair,Initech,8,0.05,2613.24,666.38
+ORD-2034,2026-05-20,East,Office,Desk Lamp,Umbrella,9,0.1,2559.91,537.58
+ORD-2035,2026-06-10,East,Office,Paper Pack,Soylent,9,0.1,2523.24,529.88
+ORD-2036,2026-06-20,North,Electronics,Monitor 4K,Wayne Co,4,0.15,2470.67,407.66
+ORD-2037,2026-07-10,North,Electronics,Laptop Pro,Acme Corp,4,0.15,18500.0,3052.5
+ORD-2038,2026-07-20,South,Furniture,Standing Desk,Globex,5,0.2,2327.6,279.31
+ORD-2039,2026-08-10,South,Furniture,Ergo Chair,Initech,5,0.2,2225.37,267.04
+ORD-2040,2026-08-20,West,Office,Desk Lamp,Umbrella,6,0.0,2418.88,725.66
+ORD-2041,2026-09-10,West,Office,Paper Pack,Soylent,6,0.0,2349.26,704.78
+ORD-2042,2026-09-20,East,Electronics,Monitor 4K,Wayne Co,7,0.05,2302.27,587.08
+ORD-2043,2026-10-10,East,Electronics,Laptop Pro,Acme Corp,7,0.05,2319.9,591.57
+ORD-2044,2026-10-20,North,Furniture,Standing Desk,Globex,8,0.1,2272.56,477.24
+ORD-2045,2026-11-10,North,Furniture,Ergo Chair,Initech,8,0.1,2397.29,503.43
+ORD-2046,2026-11-20,South,Office,Desk Lamp,Umbrella,9,0.15,2347.35,387.31
+ORD-2047,2026-12-10,South,Office,Paper Pack,Soylent,9,0.15,2569.37,423.95
+ORD-2048,2026-12-20,West,Electronics,Monitor 4K,Wayne Co,4,0.2,2514.7,301.76

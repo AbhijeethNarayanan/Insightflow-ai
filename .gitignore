@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases & temporary session uploads
+*.db
+*.sqlite
+*.sqlite3
+tmp/
+uploads/
+
+# Prevent accidental commit of user business datasets
+*.csv
+*.xlsx
+*.xls
+!eval/datasets/*.csv
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,27 @@
+# Core AI SDK (Official Google Gen AI SDK — replaces deprecated google-generativeai)
+google-genai>=3.6.0,<4.0.0
+
+# UI & Interactive Visualization
+streamlit>=1.45.0,<2.0.0
+plotly>=5.24.0,<7.0.0
+
+# Data Ingestion, Cleaning & Analytical SQL
+pandas>=2.2.0,<3.0.0
+numpy>=2.0.0,<3.0.0
+openpyxl>=3.1.5,<4.0.0
+duckdb>=1.2.0,<3.0.0
+
+# Query Validation & Typed Contracts
+sqlglot>=26.0.0,<28.0.0
+pydantic>=2.9.0,<3.0.0
+
+# Machine Learning & Forecasting
+scikit-learn>=1.6.0,<2.0.0
+
+# Executive PDF Reports & Static Chart Rendering
+reportlab>=4.2.0,<5.0.0
+matplotlib>=3.9.0,<4.0.0
+
+# Configuration & Environment
+python-dotenv>=1.0.1,<2.0.0
+PyYAML>=6.0.2,<7.0.0
